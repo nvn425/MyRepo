@@ -1,2 +1,20 @@
 this is my first command as a devops engineer
+To see the actual changes/data that are staged
+Use:
+git diff
+git diff --staged
+git diff –cached
+The important section is:
+Changes to be committed:
 
+If no files showing, your file1 has already moved all the way from staging area to the repository.
+Where is file1 then?
+You can confirm that Git is tracking it:
+git ls-files
+You'll get:
+file1
+You can also see it in your commit:
+git log --oneline
+And:
+git show
+will show the changes that were included in that commit.
